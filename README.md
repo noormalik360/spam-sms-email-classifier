@@ -1,23 +1,19 @@
-
 # Spam SMS & Email Classifier
 
-An intelligent Machine Learning application that detects whether an SMS or email message is Spam or Ham (Legitimate).
+An intelligent Machine Learning application that detects whether an SMS or email message is **Spam** or **Ham (Legitimate)** using Natural Language Processing (NLP) and Machine Learning.
 
 ## Project Overview
 
-This project uses Natural Language Processing (NLP) and Machine Learning techniques to classify text messages into two categories:
+This project uses text preprocessing, TF-IDF feature extraction, and a Multinomial Naive Bayes classifier to identify unwanted or fraudulent messages.
 
-- Spam: Unwanted or potentially fraudulent messages.
-- Ham: Legitimate messages.
-
-The application provides an interactive web interface developed using Streamlit.
+The application provides an interactive web interface built with Streamlit, allowing users to enter messages and receive instant classification results.
 
 ## Features
 
-- Text message classification
-- Spam and Ham detection
+- Spam and Ham message classification
+- Natural Language Processing (NLP)
 - TF-IDF text vectorization
-- Multinomial Naive Bayes classifier
+- Multinomial Naive Bayes algorithm
 - Prediction confidence score
 - Interactive Streamlit web application
 - Color-coded prediction results
@@ -36,19 +32,15 @@ The application provides an interactive web interface developed using Streamlit.
 
 ## Machine Learning Model
 
-**Algorithm:** Multinomial Naive Bayes
-
-**Feature Extraction:** TF-IDF Vectorization
-
-**Dataset:** UCI SMS Spam Collection
-
-**Dataset Size:** 5,572 messages
-
-**Training Samples:** 4,456
-
-**Testing Samples:** 1,114
-
-**Model Accuracy:** 97.31%
+| Component | Details |
+|---|---|
+| Algorithm | Multinomial Naive Bayes |
+| Feature Extraction | TF-IDF Vectorization |
+| Dataset | UCI SMS Spam Collection |
+| Dataset Size | 5,572 messages |
+| Training Samples | 4,456 |
+| Testing Samples | 1,114 |
+| Model Accuracy | 97.31% |
 
 ## Project Structure
 
@@ -80,7 +72,7 @@ spam-sms-email-classifier/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/noormalik360/spam-sms-email-classifier.git
 ```
 
 ### 2. Navigate to Project Directory
@@ -97,7 +89,7 @@ python3 -m venv venv
 
 ### 4. Activate Virtual Environment
 
-For macOS:
+For macOS/Linux:
 
 ```bash
 source venv/bin/activate
@@ -109,13 +101,13 @@ source venv/bin/activate
 python -m pip install -r requirements.txt
 ```
 
-### 6. Run the Web Application
+### 6. Run the Application
 
 ```bash
 streamlit run src/app.py
 ```
 
-Open the local URL displayed in your terminal.
+Open the local URL displayed in your terminal to access the application.
 
 ## Model Performance
 
@@ -130,7 +122,7 @@ Open the local URL displayed in your terminal.
 
 ## Dataset
 
-The project uses the SMS Spam Collection Dataset from the UCI Machine Learning Repository.
+The project uses the [UCI SMS Spam Collection Dataset](https://archive.ics.uci.edu/dataset/228/sms+spam+collection), containing 5,572 labelled SMS messages.
 
 ## Developer
 
@@ -138,8 +130,8 @@ The project uses the SMS Spam Collection Dataset from the UCI Machine Learning R
 
 BS Artificial Intelligence Student
 
-Founder & Developer
+Machine Learning Project
 
 ## License
 
-This project is developed for educational and portfolio purposes.
+Developed for educational and portfolio purposes.
